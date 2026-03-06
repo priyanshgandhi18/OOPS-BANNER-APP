@@ -1,8 +1,14 @@
-class OopsBannerApp{
-    OopsBannerApp(){
-
-    }
+class OopsBannerApp {
     public static void main(String[] args) {
-        System.out.println("hello");
+
+        System.out.println(
+            "  *****    *****     ******     ******  " +
+            "\n *     *  *     *   *     *   *        " +
+            "\n *     *  *     *   *     *   *        " +
+            "\n *     *  *     *   ******    ******   " +
+            "\n *     *  *     *   *              *      " +
+            "\n *     *  *     *   *              *      " +
+            "\n  *****    *****    *         ******    "
+        );
     }
 }
